@@ -2,15 +2,9 @@
 title: Colophon
 permalink: /colophon/
 kicker: About this site
-lead: "What the design means, where it borrows from, and how the site is made."
+lead: "RSS Pioneers 2027 is held in Athens, and the design sets bold modern type against thin drawings of antiquity. Here is what the elements mean and how the site is made."
 art: column
 ---
-
-## The idea
-
-RSS Pioneers 2027 is held in Athens. The design sets bold modern type against thin
-line drawings of antiquity, so the Greek references stay quiet and the page does not
-turn into a souvenir: one blue, warm paper, dark ink, and little else.
 
 ## Symbols
 
