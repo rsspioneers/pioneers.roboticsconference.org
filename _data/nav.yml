@@ -1,0 +1,7 @@
+- { title: Home, url: / }
+- { title: Program, url: /program/ }
+- { title: Pioneers, url: /pioneers/ }
+- { title: Organizers, url: /organizers/ }
+- { title: Apply, url: /apply/ }
+- { title: FAQ, url: /faq/ }
+- { title: Archive, url: /archive/ }

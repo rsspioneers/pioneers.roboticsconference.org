@@ -1,0 +1,14 @@
+---
+title: Archive
+permalink: /archive/
+layout: default
+kicker: Past editions, 2018 to 2026
+art: amphora
+---
+{% include hero.html %}
+<div class="divider" aria-hidden="true">α</div>
+<div class="years">
+  {% for y in site.data.archive %}
+  <div><a href="{{ y.url }}">{{ y.year }}</a><span class="place">{{ y.place }}</span><span class="detail">{{ y.detail }}</span></div>
+  {% endfor %}
+</div>

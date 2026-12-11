@@ -1,0 +1,7 @@
+---
+layout: default
+---
+{% include hero.html %}
+<div class="prose{% if page.plain_sections %} prose--plain{% endif %}{% if page.prose_class %} {{ page.prose_class }}{% endif %}">
+{{ content }}
+</div>

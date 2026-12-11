@@ -1,0 +1,26 @@
+---
+title: Organizers
+permalink: /organizers/
+kicker: RSS Pioneers 2027
+art: olive
+prose_class: prose--snug
+---
+{% for group in site.data.organizers %}
+<div class="role">
+  <h2>{{ group.role }}</h2>
+  {% if group.email %}<p class="contact"><span class="contact-chip">{% include email.html address=group.email %}</span></p>{% endif %}
+</div>
+<div class="people">
+  {% for person in group.people %}
+  <div class="person">
+    {% include coin.html photo=person.photo folder="organizers" name=person.name size="sm" %}
+    <div class="person-text">
+      {% if person.website %}<a class="person-name" href="{{ person.website }}">{{ person.name }}</a>{% else %}<span class="person-name">{{ person.name }}</span>{% endif %}
+      {% if person.position %}<span>{{ person.position }}</span>{% endif %}
+      {% if person.affiliation %}<span class="muted">{{ person.affiliation }}</span>{% endif %}
+      {% if person.email %}{% include email.html address=person.email %}{% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endfor %}

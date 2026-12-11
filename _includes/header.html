@@ -1,0 +1,11 @@
+<header class="site-header wrap">
+  <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <nav aria-label="Main">
+    {% for item in site.data.nav %}
+    {% assign current = false %}
+    {% if page.url == item.url %}{% assign current = true %}{% endif %}
+    {% if page.collection == "pioneers" and item.url == "/pioneers/" %}{% assign current = true %}{% endif %}
+    <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+</header>

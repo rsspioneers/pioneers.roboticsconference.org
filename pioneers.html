@@ -1,0 +1,44 @@
+---
+title: Pioneers
+permalink: /pioneers/
+layout: default
+kicker: The 2027 cohort
+art: gears
+---
+{% assign everyone = site.pioneers | sort: "sort_name" %}
+{% if everyone.size == 0 %}
+{% capture lead_text %}The 2027 cohort will be announced after results go out on March 22, 2027.{% endcapture %}
+{% else %}
+{% capture lead_text %}The {{ everyone.size }} Pioneers accepted to this year's workshop, in alphabetical order by last name.{% endcapture %}
+{% endif %}
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">{{ page.kicker }}</p>
+    <h1 class="display">{{ page.title }}</h1>
+    <p class="lead">{{ lead_text }}</p>
+    {% if everyone.size == 0 %}<div class="btn-row"><a class="btn btn--solid" href="{{ '/apply/' | relative_url }}">Call for participation</a><a class="btn btn--line" href="{{ '/archive/' | relative_url }}">Past cohorts</a></div>{% endif %}
+  </div>
+  <div class="hero-art">{% include art.html name=page.art %}</div>
+</section>
+{% if everyone.size > 0 %}
+<div class="divider" aria-hidden="true">α</div>
+{% assign themes = everyone | map: "theme" | compact | uniq | sort %}
+<div class="chips">
+  <button type="button" class="chip" data-theme="" aria-pressed="true">Everyone {{ everyone.size }}</button>
+  {% for theme in themes %}{% if theme %}{% assign in_theme = everyone | where: "theme", theme %}<button type="button" class="chip" data-theme="{{ theme }}" aria-pressed="false">{{ theme }} {{ in_theme.size }}</button>
+  {% endif %}{% endfor %}
+</div>
+<div class="cards">
+  {% for p in everyone %}
+  <a class="card" href="{{ p.url | relative_url }}" data-theme="{{ p.theme }}">
+    {% include coin.html photo=p.photo folder="pioneers" name=p.title %}
+    <span class="card-num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+    <span class="card-name">{{ p.title }}</span>
+    <span class="card-aff">{{ p.affiliation }}</span>
+    <span class="card-title">{{ p.statement_title }}</span>
+  </a>
+  {% endfor %}
+</div>
+<p class="count">Showing <span id="shown">{{ everyone.size }}</span> of {{ everyone.size }}.</p>
+<script src="{{ '/assets/js/filter.js' | relative_url }}"></script>
+{% endif %}

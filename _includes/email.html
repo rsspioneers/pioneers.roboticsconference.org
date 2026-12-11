@@ -1,0 +1,9 @@
+{%- comment -%}
+Shows an address that people can read and copy but harvesters cannot easily parse:
+decoy text is placed inside it and hidden with CSS (see .email in site.css).
+Usage: include email.html with address="name@example.edu" (see organizers.html for an example).
+{%- endcomment -%}
+{%- assign parts = include.address | split: "@" -%}
+{%- assign host = parts[1] | split: "." | first -%}
+{%- assign rest = parts[1] | remove_first: host | remove_first: "." -%}
+<span class="email">{{ parts[0] }}@<wbr><i>mail.</i>{{ host }}.<b>invalid.</b>{{ rest }}</span>

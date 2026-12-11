@@ -1,0 +1,33 @@
+# RSS Pioneers website. Edit the values here, the files in _data/, and the Markdown pages.
+title: RSS Pioneers
+edition: 2027
+tagline: An intensive workshop for Ph.D. students and early-career researchers in the robotics community.
+description: "RSS Pioneers 2027, an intensive workshop for Ph.D. students and early-career researchers in robotics, held with Robotics: Science and Systems in Athens, Greece."
+location: Athens, Greece
+workshop_date: July 5, 2027
+
+# url / baseurl are intentionally not set: GitHub's builder fills them in to match wherever
+# the site is served, before and after the custom domain connects. See DEPLOY.md if links or
+# styles break on a deploy.
+
+# General questions go to this address (shown in the FAQ).
+contact_email: chairs@pioneers.roboticsconference.org
+
+social:
+  linkedin: https://www.linkedin.com/in/rss-pioneers-3b6595346/
+  x: https://twitter.com/RSSPioneers
+
+# One Markdown file per Pioneer lives in _pioneers/. Each becomes its own page.
+collections:
+  pioneers:
+    output: true
+    permalink: /pioneers/:name/
+
+defaults:
+  - scope: { path: "", type: pioneers }
+    values: { layout: pioneer }
+  - scope: { path: "", type: pages }
+    values: { layout: page }
+
+markdown: kramdown
+exclude: [README.md, AGENTS.md, DEPLOY.md, LICENSE, Gemfile, Gemfile.lock, vendor]

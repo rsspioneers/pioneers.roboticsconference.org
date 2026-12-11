@@ -1,0 +1,52 @@
+---
+layout: default
+---
+{% assign everyone = site.pioneers | sort: "sort_name" %}
+{% for p in everyone %}{% if p.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
+<p class="back"><a href="{{ '/pioneers/' | relative_url }}">All Pioneers</a></p>
+<section class="profile">
+  {% include coin.html photo=page.photo folder="pioneers" name=page.title size="xl" %}
+  <div class="profile-text">
+    <p class="kicker">Pioneer · {{ page.cohort | default: site.edition }} cohort{% if page.theme %} · {{ page.theme }}{% endif %}</p>
+    <h1 class="display display--name">{{ page.title }}</h1>
+    <p class="profile-aff">{{ page.affiliation }}</p>
+    {% if page.statement_title %}
+    <div class="statement">
+      <h2 class="label">Research statement</h2>
+      <p class="statement-title">{{ page.statement_title }}</p>
+      {% if page.statement_pdf %}<a class="btn btn--solid" href="{{ page.statement_pdf | relative_url }}">Read the statement (PDF)</a>{% endif %}
+    </div>
+    {% endif %}
+    {% if page.website or page.linkedin %}
+    <div class="btn-row">
+      {% if page.website %}<a class="btn btn--line" href="{{ page.website }}">Personal website</a>{% endif %}
+      {% if page.linkedin %}<a class="btn btn--line" href="{{ page.linkedin }}">LinkedIn</a>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+<div class="prose">
+{% if page.lightning_group or page.poster %}
+<h2>At the workshop</h2>
+<dl class="rows">
+  {% if page.lightning_group %}<div><dt>Lightning talk</dt><dd>Group {{ page.lightning_group }}</dd></div>{% endif %}
+  {% if page.poster %}<div><dt>Poster</dt><dd>{{ page.poster }}</dd></div>{% endif %}
+</dl>
+{% endif %}
+{% if page.video %}
+<h2>Video</h2>
+<div class="video"><iframe src="{{ page.video }}" title="Video of {{ page.title }}" allowfullscreen loading="lazy"></iframe></div>
+{% endif %}
+{% assign bio = content | strip %}
+{% if bio != "" %}
+<h2>About</h2>
+{{ content }}
+{% endif %}
+</div>
+{% if everyone.size > 1 %}
+<nav class="prev-next" aria-label="Other Pioneers">
+  {% if i > 0 %}<a href="{{ everyone[prev_i].url | relative_url }}">Previous: {{ everyone[prev_i].title }}</a>{% else %}<span></span>{% endif %}
+  {% if next_i < everyone.size %}<a href="{{ everyone[next_i].url | relative_url }}">Next: {{ everyone[next_i].title }}</a>{% endif %}
+</nav>
+{% endif %}
