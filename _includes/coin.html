@@ -1,0 +1,1 @@
+<span class="coin{% if include.size %} coin--{{ include.size }}{% endif %}{% unless include.photo %} coin--empty{% endunless %}">{% if include.photo %}<img src="{{ '/assets/img/' | append: include.folder | append: '/' | append: include.photo | relative_url }}" alt="Portrait of {{ include.name }}" loading="lazy">{% endif %}<span class="coin-rim" aria-hidden="true"></span></span>

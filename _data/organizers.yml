@@ -1,0 +1,102 @@
+# Grouped by chair type. Every field except name is optional.
+#   position:    job title, shown under the name
+#   affiliation: shown in grey
+#   website:     full URL; makes the name a link
+#   photo:       a file in assets/img/organizers/ (square works best)
+#   email:       a person's own address; leave out to hide (none are shown at the moment)
+#
+# Each group can also have its own "email:", the shared role address for that set of chairs.
+# It is shown once, above the people in the group.
+#
+# Headshots are named after the person's first name, lower case, keeping the file's own
+# extension (ethan.png, jesse.jpeg). The two photo lines still switched off with a "#" have
+# no headshot yet: save one into assets/img/organizers/ under the name shown, then delete
+# the "#". A person with no photo renders as an empty coin, so missing ones are fine.
+
+- role: General Chairs
+  email: chairs@pioneers.roboticsconference.org
+  people:
+    - name: Ethan K. Gordon
+      position: Postdoc
+      affiliation: Cornell University
+      website: https://ethankgordon.com
+      photo: ethan.png
+    - name: Cristiana de Farias
+      position: Postdoc
+      affiliation: Technische Universität Darmstadt
+      website: https://crismirands.github.io
+      photo: cristiana.jpg
+
+- role: Program Chairs
+  email: program@pioneers.roboticsconference.org
+  people:
+    - name: Haozhi Qi
+      position: Assistant Professor
+      affiliation: University of Chicago
+      website: https://haozhi.io
+      photo: haozhi.jpg
+    - name: Debasmita Ghose
+      position: Assistant Professor
+      affiliation: University of Illinois Chicago
+      website: https://debasmitaghose.com
+      photo: debasmita.png
+    - name: Zuria Bauer
+      position: Senior Researcher
+      affiliation: ETH Zurich
+      website: https://zuriabauer.com
+      photo: zuria.jpg
+
+- role: Faculty Chairs
+  email: panel@pioneers.roboticsconference.org
+  people:
+    - name: Chenying Liu
+      position: Junior Research Fellow and Lecturer
+      affiliation: University of Oxford
+      website: https://www.chch.ox.ac.uk/people/dr-chenying-liu
+      photo: chenying.jpg
+    - name: David Snyder
+      position: Postdoc
+      affiliation: University of Pennsylvania
+      website: https://dasnyder5.github.io
+      photo: david.jpg
+
+- role: Publicity Chairs
+  email: publicity@pioneers.roboticsconference.org
+  people:
+    - name: Anuj Pasricha
+      position: Member of Technical Staff, R&D
+      affiliation: Berkshire Grey
+      website: https://linkedin.com/in/anujpasricha
+      photo: anuj.jpg
+    - name: Parag Khanna
+      position: Postdoc
+      affiliation: KTH Royal Institute of Technology
+      website: https://www.kth.se/profile/paragk
+      photo: parag.jpg
+
+- role: Local Chairs
+  email: local@pioneers.roboticsconference.org
+  people:
+    - name: Eduardo Sebastián
+      position: Postdoc
+      affiliation: University of Cambridge
+      website: https://eduardosebastianrodriguez.github.io
+      photo: eduardo.jpg
+    - name: Jesse Zhang
+      position: Postdoc
+      affiliation: University of Washington
+      website: https://jessezhang.net
+      photo: jesse.jpeg
+
+- role: Finance Chairs
+  email: finance@pioneers.roboticsconference.org
+  people:
+    - name: Jennifer Wakulicz
+      position: Postdoc
+      affiliation: University of Sydney
+      photo: jennifer.jpg
+    - name: Disha Kamale
+      position: Postdoc
+      affiliation: University of Michigan
+      website: https://dishakamale.github.io/robotics
+      photo: disha.png

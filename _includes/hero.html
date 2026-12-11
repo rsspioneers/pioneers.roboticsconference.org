@@ -1,0 +1,13 @@
+<section class="hero">
+  <div class="hero-text">
+    {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
+    <h1 class="display{% if page.url == '/' %} display--xl{% endif %}">{{ page.title }}</h1>
+    {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
+    {% if page.buttons %}
+    <div class="btn-row">
+      {% for b in page.buttons %}<a class="btn btn--{{ b.style | default: 'line' }}" href="{% if b.external %}{{ b.url }}{% else %}{{ b.url | relative_url }}{% endif %}">{{ b.label }}</a>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+  {% if page.art %}<div class="hero-art">{% include art.html name=page.art %}</div>{% endif %}
+</section>
