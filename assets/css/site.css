@@ -5,7 +5,7 @@
   --muted: #5C594F;       /* secondary text */
   --rule: #D5DDE3;        /* thin lines between rows */
   --tile: #E6EEF3;        /* portrait background */
-  --accent: #1F6FA3;      /* terracotta: line art, bands, underlines, hovers */
+  --accent: #1F6FA3;      /* Aegean blue: line art, bands, underlines, hovers */
   --accent-soft: #7DC9F1; /* text selection, footer link hover */
   --sans: 'Commissioner', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --greek: 'GFS Didot', Georgia, serif;
@@ -87,6 +87,9 @@ main.wrap { padding-bottom: 96px; }
 .prose--plain > h2 + * { margin-top: 32px; padding-top: 33px; }
 .prose--plain > h2::before { content: ""; height: 1px; background: var(--rule); }
 .prose--plain > h2::after { display: none; }
+
+/* Colour swatch on the colophon page */
+.swatch { display: inline-block; width: 14px; height: 14px; margin-right: 6px; border: 1px solid var(--ink); border-radius: 2px; vertical-align: -1px; }
 
 /* Key and value rows: dates, workshop details */
 :where(dl.rows) { margin: 0; }
