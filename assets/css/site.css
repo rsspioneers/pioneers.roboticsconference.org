@@ -93,6 +93,11 @@ main.wrap { padding-bottom: 96px; }
 dl.rows > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding: 16px 0; border-top: 1px solid var(--rule); }
 dl.rows > div:last-child { border-bottom: 1px solid var(--rule); }
 dl.rows dd { margin: 0; font-weight: 600; }
+/* Phones: long pairs would wrap into a stack while short ones stay side by side,
+   so stack every row the same way. */
+@media (max-width: 560px) {
+  dl.rows > div { flex-direction: column; }
+}
 
 /* Art that sits beside text inside a section */
 .prose > .side-art { justify-self: end; width: 76px; height: 0; margin: 0; overflow: visible; color: var(--accent); }
