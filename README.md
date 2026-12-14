@@ -8,7 +8,14 @@ layout live in one place each, and content is kept in Markdown and small data fi
 
 ## Run it locally
 
-You need Ruby (3.x) and Bundler.
+You need Ruby (3.x) with developer extensions, libSSL, and Bundler.
+On Ubuntu 26.04, this can be installed with:
+```
+  sudo apt install ruby ruby-dev libssl-dev
+  gem install bundler
+```
+
+Once installed, run with:
 
     bundle install
     bundle exec jekyll serve
