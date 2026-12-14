@@ -80,6 +80,7 @@ main.wrap { padding-bottom: 96px; }
 .prose > h3 + p { max-width: none; font-size: 18px; }
 .note { color: var(--muted); }
 .prose > h4 { margin: 28px 0 8px; font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
+.badge { display: inline-block; padding: 1px 8px 2px; border: 1px solid var(--accent); border-radius: 2px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); vertical-align: 2px; }
 /* Quoted prompts (e.g. the questions on the endorsement form) */
 .prose blockquote { margin: 18px 0 16px; padding: 2px 0 2px 20px; border-left: 2px solid var(--accent); max-width: 720px; }
 .prose blockquote p { margin: 10px 0; font-size: 19px; }

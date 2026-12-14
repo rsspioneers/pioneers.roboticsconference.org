@@ -22,7 +22,7 @@ Applicants must submit all of the following materials:
 * A 500-word [statement of interest](#2-statement-of-interest) describing the applicant’s motivation for applying
 * An academic [CV](#3-curriculum-vitae)
 * One [representative publication](#4-representative-publication-or-writing-sample) or writing sample
-* *Updated this year* — an [endorsement](#5-senior-researcher-endorsement) from a faculty member or senior researcher familiar with the applicant’s research. This is not a full letter of recommendation.
+* <span class="badge">Updated this year</span> An [endorsement](#5-senior-researcher-endorsement) from a faculty member or senior researcher familiar with the applicant’s research. This is not a full letter of recommendation.
 
 Each applicant will be asked to review 2-3 submitted research statements from peers in a double-blind process.
 
