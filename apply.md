@@ -18,16 +18,15 @@ The workshop is geared towards early-career researchers in robotics who are inte
 ## Application materials
 
 Applicants must submit all of the following materials:
-* An anonymized <span style="color:blue">research statement</span> of describing the applicant’s past and future research, 2 pages + references
-* A 500-word <span style="color:blue">statement of interest</span> describing the applicant’s motivation for applying
-* An academic <span style="color:blue">CV</span>
-* One <span style="color:blue">representative publication</span> or writing sample 
-* <span style="color:red">[Updated This Year]</span> An <span style="color:blue">endorsement</span> from a faculty member or senior researcher familiar with the applicant’s research.
-*This is not a full letter of recommendation.*
+* An anonymized [research statement](#1-research-statement) describing the applicant’s past and future research, 2 pages + references
+* A 500-word [statement of interest](#2-statement-of-interest) describing the applicant’s motivation for applying
+* An academic [CV](#3-curriculum-vitae)
+* One [representative publication](#4-representative-publication-or-writing-sample) or writing sample
+* *Updated this year* — an [endorsement](#5-senior-researcher-endorsement) from a faculty member or senior researcher familiar with the applicant’s research. *This is not a full letter of recommendation.*
 
 Each applicant will be asked to review 2-3 submitted research statements from peers in a double-blind process.
 
-Applications are due on <span style="color:blue">January 25, 2027</span> ([anywhere-on-earth](https://time.is/Anywhere_on_Earth)). Submissions can be made via our OpenReview page and can be edited until the deadline passes.
+Applications are due on **January 25, 2027** ([anywhere on Earth](https://time.is/Anywhere_on_Earth)). Submissions can be made via our OpenReview page and can be edited until the deadline passes.
 
 
 ### 1. Research statement
@@ -52,7 +51,11 @@ The main content of the research statement should be no longer than 2 pages. Any
 
 ### 2. Statement of interest
 
-The statement of interest should provide basic biographical information about the candidate and answer the following question: "Why do you want to participate in the workshop, and what do you hope to gain from it?" This statement should be no longer than 3500 characters (about 500 words) and will be entered into a text box in the application portal.
+The statement of interest should provide basic biographical information about the candidate and answer the following question:
+
+> Why do you want to participate in the workshop, and what do you hope to gain from it?
+
+This statement should be no longer than 3500 characters (about 500 words) and will be entered into a text box in the application portal.
 
 Please take care to describe why the Pioneers program is important to you, including its relation to your current career stage (e.g., close to graduation, entering the job market, etc.) and your institutional and personal background (e.g. first-generation student, regionally underrepresented university, etc.). This section need not be anonymized as this is only evaluated by the program committee.
 
@@ -68,14 +71,17 @@ We ask for a PDF copy of one publication, pre-print, or writing sample represent
 
 Applicants will request an endorsement from a single individual: anybody who has worked in a mentorship and/or supervisor role with you and is familiar with your research. The endorser's name and email address should be reported in the application portal.
 
-**Please tell your endorser to fill out the [endorsement form]({{ page.endorsement_form }}) by January 25, 2027.** The endorsement will consist of 3 questions.
-* How do you know the applicant? (300 char)
-* What will this person get out of the workshop? (300 char)
-* Why do you think this person should be an RSS Pioneer? (600 char)
+**Please tell your endorser to fill out the [endorsement form]({{ page.endorsement_form }}) by January 25, 2027.** The endorsement will consist of 3 questions:
+
+> How do you know the applicant? *(300 characters)*
+>
+> What will this person get out of the workshop? *(300 characters)*
+>
+> Why do you think this person should be an RSS Pioneer? *(600 characters)*
 
 The goal for requesting this letter is to expose applicants to the letter-writing process by initiating a dialogue with a mentor or supervisor. This skill of open communication is beneficial for many career paths that an applicant may pursue beyond applying to the Pioneers Program. An endorsement also encourages thoughtful, high-quality submissions to the Pioneers Program.
 
-### Additional Information
+### Additional information
 
 In addition to the above, we will also ask for the following information during the submission process:
 * Current Affiliation
@@ -85,9 +91,9 @@ In addition to the above, we will also ask for the following information during 
 * (Expected) PhD Completion Date
 * Name(s) of PhD / Postdoc Supervisors
 
-### Peer Reviews
+### Peer reviews
 
-The applicant will be required to submit 2-3 peer reviews of other submitted research statements. The research statements for review will be assigned to applicants after the submission deadline. These reviews are expected to be informative, constructive, and respectful, and to strictly adhere to the review guidelines stipulated by the program committee. Failure to submit reviews, unreasonable delays, or short / non-constructuve reviews will impact accept/reject decisions.
+The applicant will be required to submit 2-3 peer reviews of other submitted research statements. The research statements for review will be assigned to applicants after the submission deadline. These reviews are expected to be informative, constructive, and respectful, and to strictly adhere to the review guidelines stipulated by the program committee. Failure to submit reviews, unreasonable delays, or short / non-constructive reviews will impact accept/reject decisions.
 
 We expect this process to be completed by February 22, 2027.
 
