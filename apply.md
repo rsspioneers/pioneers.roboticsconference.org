@@ -78,7 +78,7 @@ The goal for requesting this letter is to expose applicants to the letter-writin
 ### Additional Information
 
 In addition to the above, we will also ask for the following information during the submission process:
-* University
+* Current Affiliation
 * Personal Website *(optional)*
 * Preferred personal pronouns *(optional)*
 * PhD / Postdoc Start Date
