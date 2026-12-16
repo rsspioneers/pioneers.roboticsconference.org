@@ -16,6 +16,7 @@ contact_email: chairs@pioneers.roboticsconference.org
 social:
   linkedin: https://www.linkedin.com/in/rss-pioneers-3b6595346/
   x: https://twitter.com/RSSPioneers
+  bluesky: https://bsky.app/profile/rsspioneers.bsky.social
 
 # One Markdown file per Pioneer lives in _pioneers/. Each becomes its own page.
 collections:
